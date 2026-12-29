@@ -203,3 +203,4 @@ My solutions to LeetCode problems.
 | 197 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | [Python](./solutions/109_Convert_Sorted_List_to_Binary_Search_Tree.py) |
 | 198 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | [Python](./solutions/3731_Find_Missing_Elements.py) |
 | 199 | 2418 | [Sort the People](https://leetcode.com/problems/sort-the-people/) | [Python](./solutions/2418_Sort_the_People.py) |
+| 200 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | [Python](./solutions/1832_Check_if_the_Sentence_Is_Pangram.py) |
