@@ -201,3 +201,4 @@ My solutions to LeetCode problems.
 | 195 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | [Python](./solutions/3550_Smallest_Index_With_Digit_Sum_Equal_to_Index.py) |
 | 196 | 114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | [Python](./solutions/114_Flatten_Binary_Tree_to_Linked_List.py) |
 | 197 | 109 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | [Python](./solutions/109_Convert_Sorted_List_to_Binary_Search_Tree.py) |
+| 198 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | [Python](./solutions/3731_Find_Missing_Elements.py) |
