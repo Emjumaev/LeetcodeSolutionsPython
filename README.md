@@ -206,3 +206,4 @@ My solutions to LeetCode problems.
 | 200 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | [Python](./solutions/1832_Check_if_the_Sentence_Is_Pangram.py) |
 | 201 | 3446 | [Sort Matrix by Diagonals](https://leetcode.com/problems/sort-matrix-by-diagonals/) | [Python](./solutions/3446_Sort_Matrix_by_Diagonals.py) |
 | 202 | 1305 | [All Elements in Two Binary Search Trees](https://leetcode.com/problems/all-elements-in-two-binary-search-trees/) | [Python](./solutions/1305_All_Elements_in_Two_Binary_Search_Trees.py) |
+| 203 | 2482 | [Difference Between Ones and Zeros in Row and Column](https://leetcode.com/problems/difference-between-ones-and-zeros-in-row-and-column/) | [Python](./solutions/2482_Difference_Between_Ones_and_Zeros_in_Row_and_Column.py) |
